@@ -1,0 +1,33 @@
+# --- Web backend ---
+fastapi==0.127.1
+uvicorn==0.40.0
+python-dotenv==1.0.1
+python-multipart
+Jinja2==3.1.6
+
+# --- Auth ---
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+email-validator
+
+# --- Mongo ---
+pymongo==4.15.5
+langchain-mongodb
+
+# --- LangChain (leave unpinned to avoid resolver conflicts) ---
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+
+# --- PDF ---
+pypdf==5.0.1
+
+# --- Embeddings + retrieval ---
+sentence-transformers==3.1.1
+faiss-cpu==1.13.2
+rank-bm25==0.2.2
+bm25s==0.2.14
